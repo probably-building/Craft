@@ -81,7 +81,7 @@ Keep comments concise and focused on explaining intent, design decisions, or non
 ---
 ## License
 
-By contributing, you agree that your contributions will be licensed under the BSD license.
+By contributing, you agree that your contributions will be licensed under the MIT license.
 
 ---
 ## You might also want to read
